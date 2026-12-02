@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Cơ Bản – Lab 04 | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== THANH ĐIỀU HƯỚNG ===== -->
+  <header class="topbar">
+    <a class="brand" href="#top">CSS-CoBan</a>
+    <nav>
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#exercise">Exercise</a>
+      <a href="#kien-thuc">Kiến thức</a>
+      <a href="#tu-danh-gia">Tự đánh giá</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== 1. THÔNG TIN CÁ NHÂN ===== -->
+    <section class="hero">
+      <div class="avatar">
+        <span>HV</span>
+        <img src="images/avatar.jpg" alt="Ảnh đại diện" onerror="this.style.display='none'">
+      </div>
+      <div class="hero-info">
+        <p class="tag">Phát triển ứng dụng TMĐT – Chương 3: CSS</p>
+        <h1>NGUYỄN LONG HUY</h1>
+        <ul class="info-list">
+          <li><strong>MSSV:</strong> 89244020125</li>
+          <li><strong>Lớp học phần:</strong> PHÁT TRIỂN ỨNG DỤNG THƯƠNG MẠI ĐIỆN TỬ </li>
+          <li><strong>GitHub:</strong>
+            <a href="https://github.com/huyprv-nr01/HW2TMDT/tree/main" target="_blank" rel="noopener">https://github.com/huyprv-nr01/HW2TMDT/tree/main</a>
+          </li>
+        </ul>
+        <a class="btn" href="#exercise">Xem các Exercise →</a>
+        <a class="btn btn-outline" href="https://github.com/huyprv-nr01/HW2TMDT/tree/main" target="_blank" rel="noopener">Repository</a>
+      </div>
+    </section>
+
+    <!-- ===== 2. GIỚI THIỆU BÀI THỰC HÀNH ===== -->
+    <section id="gioi-thieu" class="card">
+      <h2>Giới thiệu bài thực hành</h2>
+      <p>
+        Lab 04 giúp tác giả làm quen với CSS từ những bước đầu tiên: cách gắn CSS vào trang HTML,
+        cách chọn đúng phần tử cần định dạng, cách trình duyệt quyết định quy tắc nào được áp dụng,
+        rồi đến khoảng cách, màu nền, font chữ và đoạn văn. Qua 13 Exercise, tác giả hiểu rằng
+        HTML chỉ lo nội dung, còn CSS mới là phần quyết định giao diện, bố cục và trải nghiệm
+        của người dùng. Một website thương mại điện tử dễ nhìn, dễ đọc và dễ bấm mua
+        phụ thuộc rất nhiều vào CSS.
+      </p>
+    </section>
+
+    <!-- ===== 3. DANH SÁCH EXERCISE ===== -->
+    <section id="exercise">
+      <h2 class="section-title">Danh sách Exercise – Lab 04</h2>
+      <p class="muted">
+        Hoặc xem toàn bộ tại <a href="Lab04/index.html">trang danh sách Lab 04</a>.
+      </p>
+
+      <div class="grid">
+
+        <!-- Nhóm 4.1 – 4.3 -->
+        <article class="group g1">
+          <h3>Exercise 4.1 – 4.3</h3>
+          <p>Adding Styles, Embedded Style Sheets, External Style Sheets</p>
+          <ul>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise01.html" target="_blank" rel="noopener">4.1 Adding Styles (inline)</a></li>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise02.html" target="_blank" rel="noopener">4.2 Embedded Style Sheets</a></li>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise03.html" target="_blank" rel="noopener">4.3 External Style Sheets</a></li>
+          </ul>
+        </article>
+
+        <!-- Nhóm 4.4 – 4.7 -->
+        <article class="group g2">
+          <h3>Exercise 4.4 – 4.7</h3>
+          <p>CSS Selectors</p>
+          <ul>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise04.html" target="_blank" rel="noopener">4.4 Element, Class, ID</a></li>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise05.html" target="_blank" rel="noopener">4.5 Attribute Selectors</a></li>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise06.html" target="_blank" rel="noopener">4.6 Pseudo Selectors and Lists</a></li>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise07.html" target="_blank" rel="noopener">4.7 Contextual Selectors</a></li>
+          </ul>
+        </article>
+
+        <!-- Nhóm 4.8 – 4.10 -->
+        <article class="group g3">
+          <h3>Exercise 4.8 – 4.10</h3>
+          <p>CSS Cascade, Box Model, Background Style</p>
+          <ul>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise08.html" target="_blank" rel="noopener">4.8 CSS Cascade</a></li>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise09.html" target="_blank" rel="noopener">4.9 Borders, Margins, Padding</a></li>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise10.html" target="_blank" rel="noopener">4.10 Background Style</a></li>
+          </ul>
+        </article>
+
+        <!-- Nhóm 4.11 – 4.13 -->
+        <article class="group g4">
+          <h3>Exercise 4.11 – 4.13</h3>
+          <p>CSS Font Sizes, CSS Fonts, CSS Paragraphs</p>
+          <ul>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise11.html" target="_blank" rel="noopener">4.11 CSS Font Sizes</a></li>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise12.html" target="_blank" rel="noopener">4.12 CSS Fonts</a></li>
+            <li><a href="https://github.com/huyprv-nr01/HW2TMDT/blob/20a76aae0c4deb9fc9901565619caab1f2e22905/CSS%20Co%20Ban/Lab04/lab04-exercise13.html" target="_blank" rel="noopener">4.13 CSS Paragraphs</a></li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== 4. KIẾN THỨC ĐÃ HỌC ===== -->
+    <section id="kien-thuc">
+      <h2 class="section-title">Kiến thức và kỹ năng đã học</h2>
+      <div class="skills">
+        <div class="skill">
+          <h4>3 cách viết CSS</h4>
+          <p>Inline viết ngay trong thẻ, embedded đặt trong <code>&lt;style&gt;</code>, external tách ra file <code>.css</code> riêng. Cách thứ ba gọn và dễ bảo trì nhất khi website có nhiều trang.</p>
+        </div>
+        <div class="skill">
+          <h4>Bộ chọn (Selectors)</h4>
+          <p>Chọn theo thẻ, class, id, thuộc tính, trạng thái như <code>:hover</code>, và theo vị trí trong cây HTML (con cháu, con trực tiếp, anh em).</p>
+        </div>
+        <div class="skill">
+          <h4>Cascade &amp; Specificity</h4>
+          <p>Khi nhiều quy tắc cùng tác động lên một phần tử, trình duyệt xét độ cụ thể của bộ chọn rồi đến thứ tự xuất hiện để quyết định quy tắc thắng.</p>
+        </div>
+        <div class="skill">
+          <h4>Box Model</h4>
+          <p>Mỗi phần tử là một chiếc hộp gồm nội dung, padding (đệm trong), border (viền) và margin (khoảng cách ngoài). Hiểu rõ giúp căn khoảng cách chính xác.</p>
+        </div>
+        <div class="skill">
+          <h4>Màu và hình nền</h4>
+          <p>Đặt màu nền, ảnh nền, vị trí ảnh bằng <code>background-position</code> và dùng sprite để gom nhiều hình nhỏ vào một ảnh.</p>
+        </div>
+        <div class="skill">
+          <h4>Chữ và đoạn văn</h4>
+          <p>Chọn font, đổi cỡ chữ bằng px/rem, chỉnh căn lề, thụt đầu dòng, giãn dòng, giãn chữ để văn bản dễ đọc hơn.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. TỰ ĐÁNH GIÁ ===== -->
+    <section id="tu-danh-gia" class="card">
+      <h2>Tự đánh giá sau khi hoàn thành</h2>
+      <p>
+        Sau Lab 04, tác giả nắm được cách gắn CSS, các loại bộ chọn, nguyên tắc cascade
+        và box model. Exercise 4.9 về border, margin, padding là bài hữu ích nhất vì mọi
+        giao diện đều cần căn khoảng cách, còn Exercise 4.8 về cascade khiến tác giả thấy khó
+        nhất do phải tính độ ưu tiên giữa các quy tắc. Trong thương mại điện tử, tác giả có thể
+        dùng CSS để thiết kế thẻ sản phẩm có viền và đổ bóng, tạo trạng thái hover cho menu
+        và nút "Mua ngay", định dạng giá bán nổi bật hơn giá gốc, đồng thời giữ màu sắc và
+        kiểu chữ nhất quán để khách dễ đọc và dễ quyết định mua. Tác giả cần luyện thêm về bố cục
+        Flexbox/Grid và giao diện responsive cho điện thoại.
+      </p>
+
+      <!-- Demo nhỏ: thẻ sản phẩm TMĐT -->
+      <div class="demo">
+        <p class="muted">Ví dụ áp dụng: thẻ sản phẩm dùng border, padding, hover.</p>
+        <div class="product">
+          <div class="product-img">📱</div>
+          <h5>Điện thoại mẫu 256GB</h5>
+          <p class="price">24.990.000đ <del>29.990.000đ</del></p>
+          <a class="btn" href="#top">Mua ngay</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 – NGUYỄN LONG HUY – MSSV 89244020125 · Phát triển ứng dụng TMĐT – UEH</p>
+  </footer>
+
+</body>
+</html>
